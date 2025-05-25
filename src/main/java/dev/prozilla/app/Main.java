@@ -1,4 +1,4 @@
-package dev.prozilla;
+package dev.prozilla.app;
 
 import dev.prozilla.pine.core.ApplicationBuilder;
 

@@ -20,10 +20,10 @@ repositories {
 }
 
 dependencies {
-    implementation "dev.prozilla:pine:1.0.2"
+    implementation "dev.prozilla:pine:1.2.0"
 }
 
 tasks.register("run", JavaExec) {
-    mainClass = "dev.prozilla.Main"
+    mainClass = "dev.prozilla.app.Main"
     classpath = sourceSets.main.runtimeClasspath
 }
