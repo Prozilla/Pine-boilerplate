@@ -1,7 +1,7 @@
 package dev.prozilla.app;
 
 import dev.prozilla.pine.common.math.vector.GridAlignment;
-import dev.prozilla.pine.common.system.resource.Color;
+import dev.prozilla.pine.common.system.Color;
 import dev.prozilla.pine.core.entity.Entity;
 import dev.prozilla.pine.core.entity.prefab.ui.NodeRootPrefab;
 import dev.prozilla.pine.core.entity.prefab.ui.TextPrefab;
