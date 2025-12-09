@@ -15,7 +15,7 @@ public class Main {
 		applicationBuilder.setWindowSize(800, 600);
 		applicationBuilder.setInitialScene(new Scene());
 		
-		applicationBuilder.buildAndRun();
+		applicationBuilder.build().run();
 	}
 	
 }

@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation "dev.prozilla:pine:2.0.3"
+    implementation "dev.prozilla:pine:3.0.0"
 }
 
 tasks.register("run", JavaExec) {
