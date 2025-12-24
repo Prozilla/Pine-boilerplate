@@ -1,0 +1,6 @@
+{
+	"mainClass": "dev.prozilla.app.Main",
+	"gameName": "Pine Boilerplate",
+	"jar": "build/libs/pine-boilerplate-1.0.0-all.jar",
+	"includeJre": false
+}

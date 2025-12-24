@@ -10,7 +10,7 @@ public class Main {
 	public static void main(String[] args) {
 		ApplicationBuilder applicationBuilder = new ApplicationBuilder();
 		
-		applicationBuilder.setTitle("Pine boilerplate");
+		applicationBuilder.setTitle("Pine Boilerplate");
 		applicationBuilder.setIcons("pine.png");
 		applicationBuilder.setWindowSize(800, 600);
 		applicationBuilder.setInitialScene(new Scene());
